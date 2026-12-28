@@ -1,0 +1,50 @@
+{
+  "title": "How Neural Networks Learn",
+  "pipeline": "animated-explainer",
+  "resolution": "1280x720",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "01",
+      "title": "How Do Computers Learn?",
+      "subtitle": "It doesn't memorize rules. It learns from experience, just like a brain.",
+      "image": "assets/scene_01.png",
+      "audio": "assets/audio_01.mp3"
+    },
+    {
+      "id": "02",
+      "title": "Inside a Neuron & Weights",
+      "subtitle": "Each connection carries a weight that decides how much a signal matters.",
+      "image": "assets/scene_02.png",
+      "audio": "assets/audio_02.mp3"
+    },
+    {
+      "id": "03",
+      "title": "Forward Pass: Making a Guess",
+      "subtitle": "Signals flow layer by layer to produce a prediction: 80% cat, 20% dog.",
+      "image": "assets/scene_03.png",
+      "audio": "assets/audio_03.mp3"
+    },
+    {
+      "id": "04",
+      "title": "Measuring the Mistake (Loss)",
+      "subtitle": "A loss function compares the guess to the true answer and measures the error.",
+      "image": "assets/scene_04.png",
+      "audio": "assets/audio_04.mp3"
+    },
+    {
+      "id": "05",
+      "title": "Backpropagation & Gradient Descent",
+      "subtitle": "The error flows backward, nudging every weight in the right direction.",
+      "image": "assets/scene_05.png",
+      "audio": "assets/audio_05.mp3"
+    },
+    {
+      "id": "06",
+      "title": "From Chaos to Intelligence",
+      "subtitle": "Repeat millions of times, and random numbers become a pattern-finding machine.",
+      "image": "assets/scene_06.png",
+      "audio": "assets/audio_06.mp3"
+    }
+  ]
+}
